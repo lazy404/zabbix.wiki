@@ -9,3 +9,7 @@ Tested with triggers like
 When activated it stays active (without primary activation) until it's acknowledged.
 
 see https://support.zabbix.com/browse/ZBXNEXT-104 for more info
+
+Current sources can be downloaded at (based on zabbix 2.4.3)
+
+https://github.com/lazy404/zabbix/archive/trigger.ack.zip
